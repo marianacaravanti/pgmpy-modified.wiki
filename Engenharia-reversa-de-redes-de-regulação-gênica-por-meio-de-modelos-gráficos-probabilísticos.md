@@ -1,4 +1,4 @@
-Este repositório possui uma extensão da biblioteca _pgmpy_ implementada em python. Pgmpy é uma biblioteca que implementa modelos gráficos probabilísticos, em especial o modelo de redes Bayesianas proposto por Koller & Friedman em Probabilistic Graphical Models: principles and techniques. 
+Este repositório possui uma extensão da biblioteca _pgmpy_ implementada em python. Pgmpy é uma biblioteca que implementa modelos gráficos probabilísticos, em especial o modelo de redes Bayesianas proposto por Koller & Friedman em _Probabilistic Graphical Models: principles and techniques, 2009_. 
 
 A biblioteca foi modificada de modo a permitir algumas funcionalidades extras, entre elas:
 1. Implementação do modelo de redes Bayesianas dinâmicas;
